@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.75"
+        android:scaleY="0.75"
+        android:translateX="13.5"
+        android:translateY="13.5">
+        <!-- Farm Ledger Book Base -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M24,20 L76,20 C80.4,20 84,23.6 84,28 L84,80 C84,84.4 80.4,88 76,88 L24,88 C24,88 24,20 24,20 Z" />
+        <!-- Ledger Spine / Binding -->
+        <path
+            android:fillColor="#FFD54F"
+            android:pathData="M24,20 L34,20 L34,88 L24,88 C21.8,88 20,86.2 20,84 L20,24 C20,21.8 21.8,20 24,20 Z" />
+        <!-- Wheat Sheaf & Stalks in Center -->
+        <path
+            android:fillColor="#2E7D32"
+            android:pathData="M54,78 L54,38"
+            android:strokeWidth="3.5"
+            android:strokeColor="#2E7D32"
+            android:strokeLineCap="round" />
+        <!-- Golden Wheat Grains -->
+        <path
+            android:fillColor="#F57F17"
+            android:pathData="M54,34 C58,30 62,34 54,44 C46,34 50,30 54,34 Z" />
+        <path
+            android:fillColor="#F9A825"
+            android:pathData="M54,44 C60,40 65,46 54,54 C43,46 48,40 54,44 Z" />
+        <path
+            android:fillColor="#FBC02D"
+            android:pathData="M54,54 C61,50 66,57 54,64 C42,57 47,50 54,54 Z" />
+        <!-- Accounting Lines / Ruled Lines -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#81C784"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:pathData="M68,36 L78,36 M68,46 L78,46 M68,56 L78,56 M68,66 L78,66" />
+        <!-- Badge Currency / Khata Rupee Stamp -->
+        <path
+            android:fillColor="#2E7D32"
+            android:pathData="M40,70 A8,8 0 1,0 40,86 A8,8 0 1,0 40,70" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M37,74 L43,74 M37,77 L42,77 M38,74 L38,82 M40,77 L43,82"
+            android:strokeWidth="1.2"
+            android:strokeColor="#FFFFFF" />
+    </group>
+</vector>
+

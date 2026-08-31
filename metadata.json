@@ -1,0 +1,6 @@
+{
+  "name": "JARWAR AGRICULTURE FARM",
+  "description": "Professional Farmer Billing & Settlement System for Jarwar Agriculture Farm with Crop Income Bills, Expense Receipts, Cash Advances, and Final Settlements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
